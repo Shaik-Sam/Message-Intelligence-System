@@ -1,0 +1,92 @@
+[
+  {
+    "message_id": "MSG_0002",
+    "category": "action_required",
+    "confidence": 0.9,
+    "reason": "The sender is requesting that a task be completed, with a deadline phrase such as 'by', 'before', or 'due on'."
+  },
+  {
+    "message_id": "MSG_0007",
+    "category": "action_required",
+    "confidence": 0.9,
+    "reason": "The sender is requesting that a task be completed, with a deadline phrase such as 'by', 'before', or 'due on'."
+  },
+  {
+    "message_id": "MSG_0001",
+    "category": "meeting_or_event",
+    "confidence": 0.93,
+    "reason": "The message announces or reminds about a scheduled meeting, appointment, or event with a date, time, or location."
+  },
+  {
+    "message_id": "MSG_0003",
+    "category": "meeting_or_event",
+    "confidence": 0.93,
+    "reason": "The message announces or reminds about a scheduled meeting, appointment, or event with a date, time, or location."
+  },
+  {
+    "message_id": "MSG_0009",
+    "category": "personal_information",
+    "confidence": 0.85,
+    "reason": "The message shares a personal preference, habit, or profile detail about the sender that is not itself a credential or account identifier."
+  },
+  {
+    "message_id": "MSG_0016",
+    "category": "personal_information",
+    "confidence": 0.85,
+    "reason": "The message shares a personal preference, habit, or profile detail about the sender that is not itself a credential or account identifier."
+  },
+  {
+    "message_id": "MSG_0004",
+    "category": "general_information",
+    "confidence": 0.75,
+    "reason": "The message shares a factual update or status notice with no request, deadline, event, or sensitive value detected."
+  },
+  {
+    "message_id": "MSG_0006",
+    "category": "general_information",
+    "confidence": 0.75,
+    "reason": "The message shares a factual update or status notice with no request, deadline, event, or sensitive value detected."
+  },
+  {
+    "message_id": "MSG_0014",
+    "category": "promotional",
+    "confidence": 0.94,
+    "reason": "The message advertises a discount, offer, or subscription and includes a promotional code or marketing call to action."
+  },
+  {
+    "message_id": "MSG_0015",
+    "category": "promotional",
+    "confidence": 0.94,
+    "reason": "The message advertises a discount, offer, or subscription and includes a promotional code or marketing call to action."
+  },
+  {
+    "message_id": "MSG_0005",
+    "category": "sensitive_information",
+    "confidence": 0.95,
+    "reason": "The message contains a credential, account identifier, or private detail such as a password, OTP, token, card, bank, ID, or address value."
+  },
+  {
+    "message_id": "MSG_0013",
+    "category": "sensitive_information",
+    "confidence": 0.95,
+    "reason": "The message contains a credential, account identifier, or private detail such as a password, OTP, token, card, bank, ID, or address value."
+  },
+  {
+    "message_id": "MSG_0012",
+    "category": "general_information",
+    "confidence": 0.75,
+    "reason": "The message shares a factual update or status notice with no request, deadline, event, or sensitive value detected."
+  },
+  {
+    "message_id": "MSG_0024",
+    "category": "personal_information",
+    "confidence": 0.85,
+    "reason": "The message shares a personal preference, habit, or profile detail about the sender that is not itself a credential or account identifier."
+  },
+  {
+    "message_id": "MSG_0037",
+    "category": "general_information",
+    "confidence": 0.5,
+    "reason": "The message is vague about whether it requires action or refers to an event; no explicit deadline, date, or clear request was found."
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "total_messages": 900,
+  "category_counts": {
+    "meeting_or_event": 150,
+    "action_required": 220,
+    "general_information": 210,
+    "sensitive_information": 100,
+    "personal_information": 110,
+    "promotional": 110
+  },
+  "extracted_task_count": 200,
+  "extracted_event_count": 150,
+  "sensitive_finding_count": 100,
+  "mandatory_id_count": 15
+}
